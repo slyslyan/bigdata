@@ -1,0 +1,2 @@
+# bigdata
+用hadoop和scala实现在一个linux 客户端和两个linux服务器端进行大数据开发
